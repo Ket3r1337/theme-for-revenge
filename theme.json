@@ -234,12 +234,12 @@
       "#b366ff"
     ],
     "CONTROL_CRITICAL_PRIMARY_BACKGROUND_ACTIVE": [
-      "#a82a42",
-      "#a82a42"
+      "#4d0099",
+      "#4d0099"
     ],
     "CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT": [
-      "#d93a58",
-      "#d93a58"
+      "#7b2fd0",
+      "#7b2fd0"
     ],
     "CONTROL_CRITICAL_SECONDARY_BACKGROUND_ACTIVE": [
       "#7800f133",
@@ -806,8 +806,8 @@
       "#7800f12d"
     ],
     "STATUS_DANGER": [
-      "#d93a58",
-      "#d93a58"
+      "#7b2fd0",
+      "#7b2fd0"
     ],
     "SWITCH_BACKGROUND_SELECTED_DEFAULT": [
       "#6900d1",
@@ -1301,9 +1301,9 @@
     "WHITE": "#ffffff",
     "WHITE_500": "#ffffff",
     "ROLE_DEFAULT": "#ffffff",
-    "RED_400": "#e0556e",
-    "RED_NEW_45": "#d93a58",
-    "RED_NEW_50": "#e0556e",
+    "RED_400": "#9b5de5",
+    "RED_NEW_45": "#7b2fd0",
+    "RED_NEW_50": "#9b5de5",
     "GREEN_360": "#bb00c5",
     "GREEN_NEW_22": "#bb00c5",
     "GREEN_NEW_31": "#bb00c5",
@@ -1457,11 +1457,11 @@
     "OPACITY_BLACK_88": "#000000e0",
     "OPACITY_BLACK_92": "#000000eb",
     "OPACITY_BLACK_96": "#000000f5",
-    "OPACITY_RED_4": "#d93a580a",
-    "OPACITY_RED_8": "#d93a5814",
-    "OPACITY_RED_12": "#d93a581f",
-    "OPACITY_RED_16": "#d93a5829",
-    "OPACITY_RED_20": "#d93a5833"
+    "OPACITY_RED_4": "#7b2fd00a",
+    "OPACITY_RED_8": "#7b2fd014",
+    "OPACITY_RED_12": "#7b2fd01f",
+    "OPACITY_RED_16": "#7b2fd029",
+    "OPACITY_RED_20": "#7b2fd033"
   },
   "fonts": {
     "ggsans-Bold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
